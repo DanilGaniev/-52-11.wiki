@@ -1,5 +1,6 @@
 Welcome to the -52-11 wiki!
-![image](https://github.com/DanilGaniev/-52-11/assets/63299180/57aae04e-6807-431c-8bb4-351a4b33366b)
+![image](https://github.com/DanilGaniev/-52-11/assets/63299180/64f87b42-668c-4538-a55d-3745a34d3c10)
+
 
 
 
